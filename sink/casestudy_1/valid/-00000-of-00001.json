@@ -1,0 +1,2 @@
+{'transaction_id': 'txn001', 'user_id': '123', 'product_id': 'prod001', 'quantity': 2, 'price': 20.0, 'timestamp': '2023-10-01T10:00:00Z', 'total_sales': 40.0}
+{'transaction_id': 'txn002', 'user_id': '456', 'product_id': 'prod002', 'quantity': 1, 'price': 50.0, 'timestamp': '2023-10-01T11:00:00Z', 'total_sales': 50.0}
